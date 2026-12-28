@@ -1,34 +1,54 @@
 {
  "v": 1,
- "ver": 1,
+ "ver": 2,
  "updated": "2026-12-28",
- "note": "قائمة حزم التطبيق؛ تُحمَّل مرة واحدة وتُتحقق بـsha256 قبل التثبيت.",
- "base": "https://raw.githubusercontent.com/mawsuah-packs/mawsuah-packs/main/",
- "total_bytes": 155358961,
+ "note": "حزم الشروح المربوطة بأرقام الأحاديث (book:number) — مطابقة فريدة فقط.",
  "files": [
   {
-   "id": "packs-basic",
-   "title": "الحزم الأساسية — شروح وكتب مساندة",
-   "file": "packs-basic.mktpack",
-   "url": "https://raw.githubusercontent.com/mawsuah-packs/mawsuah-packs/main/packs-basic.mktpack",
-   "bytes": 15395578,
-   "sha256": "51e183bccc3afd568d400366cd8fb87cf44de4943111b69ea9257f6a6f08ebf2"
+   "id": "الشروح-المربوطة-1",
+   "title": "الشروح-المربوطة-1",
+   "file": "sharh-linked-1.mktpack",
+   "bytes": 42736442,
+   "sha256": "251daaca14f7528a22cba10fbbd58e45e776624ca303b3fa51fae526973efc19",
+   "packs": 5,
+   "units": 28902,
+   "mirrors": [
+    "https://cdn.jsdelivr.net/gh/mawsuah-packs/mawsuah-packs@main/",
+    "https://ghproxy.net/https://raw.githubusercontent.com/mawsuah-packs/mawsuah-packs/main/",
+    "https://cdn.statically.io/gh/mawsuah-packs/mawsuah-packs/main/",
+    "https://raw.githubusercontent.com/mawsuah-packs/mawsuah-packs/main/"
+   ]
   },
   {
-   "id": "packs-sharh-1",
-   "title": "الشروح — المجموعة الأولى",
-   "file": "packs-sharh-1.mktpack",
-   "url": "https://raw.githubusercontent.com/mawsuah-packs/mawsuah-packs/main/packs-sharh-1.mktpack",
-   "bytes": 69872838,
-   "sha256": "190858e0be55c043b916846600ba05c62758324c898e6b6305716d1ce7e69ac1"
+   "id": "الشروح-المربوطة-2",
+   "title": "الشروح-المربوطة-2",
+   "file": "sharh-linked-2.mktpack",
+   "bytes": 25858708,
+   "sha256": "3c2720bc2f7afb739270de1b42a845840a2eac5e0cd577a19912260d39646543",
+   "packs": 8,
+   "units": 32748,
+   "mirrors": [
+    "https://cdn.jsdelivr.net/gh/mawsuah-packs/mawsuah-packs@main/",
+    "https://ghproxy.net/https://raw.githubusercontent.com/mawsuah-packs/mawsuah-packs/main/",
+    "https://cdn.statically.io/gh/mawsuah-packs/mawsuah-packs/main/",
+    "https://raw.githubusercontent.com/mawsuah-packs/mawsuah-packs/main/"
+   ]
   },
   {
-   "id": "packs-sharh-2",
-   "title": "الشروح — المجموعة الثانية",
-   "file": "packs-sharh-2.mktpack",
-   "url": "https://raw.githubusercontent.com/mawsuah-packs/mawsuah-packs/main/packs-sharh-2.mktpack",
-   "bytes": 70090545,
-   "sha256": "73093305fb074b5e267ecf8d8844d64bb904f863dfb06670a259af4f9f552ee2"
+   "id": "الشروح-المربوطة-3",
+   "title": "الشروح-المربوطة-3",
+   "file": "sharh-linked-3.mktpack",
+   "bytes": 27979741,
+   "sha256": "18b61f18d4c8d3c0ca733d611512232aa64500014bb12b2c29d74be3dac53f49",
+   "packs": 12,
+   "units": 23622,
+   "mirrors": [
+    "https://cdn.jsdelivr.net/gh/mawsuah-packs/mawsuah-packs@main/",
+    "https://ghproxy.net/https://raw.githubusercontent.com/mawsuah-packs/mawsuah-packs/main/",
+    "https://cdn.statically.io/gh/mawsuah-packs/mawsuah-packs/main/",
+    "https://raw.githubusercontent.com/mawsuah-packs/mawsuah-packs/main/"
+   ]
   }
- ]
+ ],
+ "total_bytes": 96574891
 }
