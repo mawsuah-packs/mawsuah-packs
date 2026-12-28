@@ -1,0 +1,34 @@
+{
+ "v": 1,
+ "ver": 1,
+ "updated": "2026-12-28",
+ "note": "قائمة حزم التطبيق؛ تُحمَّل مرة واحدة وتُتحقق بـsha256 قبل التثبيت.",
+ "base": "https://raw.githubusercontent.com/mawsuah-packs/mawsuah-packs/main/",
+ "total_bytes": 155358961,
+ "files": [
+  {
+   "id": "packs-basic",
+   "title": "الحزم الأساسية — شروح وكتب مساندة",
+   "file": "packs-basic.mktpack",
+   "url": "https://raw.githubusercontent.com/mawsuah-packs/mawsuah-packs/main/packs-basic.mktpack",
+   "bytes": 15395578,
+   "sha256": "51e183bccc3afd568d400366cd8fb87cf44de4943111b69ea9257f6a6f08ebf2"
+  },
+  {
+   "id": "packs-sharh-1",
+   "title": "الشروح — المجموعة الأولى",
+   "file": "packs-sharh-1.mktpack",
+   "url": "https://raw.githubusercontent.com/mawsuah-packs/mawsuah-packs/main/packs-sharh-1.mktpack",
+   "bytes": 69872838,
+   "sha256": "190858e0be55c043b916846600ba05c62758324c898e6b6305716d1ce7e69ac1"
+  },
+  {
+   "id": "packs-sharh-2",
+   "title": "الشروح — المجموعة الثانية",
+   "file": "packs-sharh-2.mktpack",
+   "url": "https://raw.githubusercontent.com/mawsuah-packs/mawsuah-packs/main/packs-sharh-2.mktpack",
+   "bytes": 70090545,
+   "sha256": "73093305fb074b5e267ecf8d8844d64bb904f863dfb06670a259af4f9f552ee2"
+  }
+ ]
+}
