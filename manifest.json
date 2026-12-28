@@ -2,15 +2,15 @@
  "v": 1,
  "ver": 2,
  "updated": "2026-12-28",
- "note": "حزم الشروح المربوطة بأرقام الأحاديث (book:number) — مطابقة فريدة فقط.",
+ "note": "حزم الشروح (٢٧ حزمة: ٢٥ مربوطة بأرقام الأحاديث + ٢ للقراءة فقط) — مطابقة فريدة فقط.",
  "files": [
   {
    "id": "الشروح-المربوطة-1",
    "title": "الشروح-المربوطة-1",
    "file": "sharh-linked-1.mktpack",
-   "bytes": 42736442,
-   "sha256": "251daaca14f7528a22cba10fbbd58e45e776624ca303b3fa51fae526973efc19",
-   "packs": 5,
+   "bytes": 43595543,
+   "sha256": "d2bc4fd954bb8d458a01a174cffe4a6a14e60bf119fead713ba9c056224745a3",
+   "packs": 7,
    "units": 28902,
    "mirrors": [
     "https://cdn.jsdelivr.net/gh/mawsuah-packs/mawsuah-packs@main/",
@@ -50,5 +50,12 @@
    ]
   }
  ],
- "total_bytes": 96574891
+ "total_bytes": 97433992,
+ "apk": {
+  "file": "apk/al-mawsuah-v7.2.apk",
+  "release": "https://github.com/mawsuah-packs/mawsuah-packs/releases/download/v7.2/al-mawsuah-v7.2.apk",
+  "bytes": 129632730,
+  "md5": "dcfb95147be5c47f4b06dd6fe3bdca71",
+  "sha256": "baa7891e288507c3c07a360f026582bb32bfd8794d07bbbf3f771a7e3d8f72f0"
+ }
 }
