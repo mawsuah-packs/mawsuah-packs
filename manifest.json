@@ -2,7 +2,7 @@
  "v": 1,
  "ver": 2,
  "updated": "2026-12-28",
- "note": "حزم الشروح (٢٧ حزمة: ٢٥ مربوطة بأرقام الأحاديث + ٢ للقراءة فقط) — مطابقة فريدة فقط.",
+ "note": "حزم الشروح (٢٧ حزمة: ٢٥ مربوطة + ٢ للقراءة فقط) + بيانات APK v7.3 (فيه أحكام العلماء).",
  "files": [
   {
    "id": "الشروح-المربوطة-1",
@@ -52,10 +52,10 @@
  ],
  "total_bytes": 97433992,
  "apk": {
-  "file": "apk/al-mawsuah-v7.2.apk",
-  "release": "https://github.com/mawsuah-packs/mawsuah-packs/releases/download/v7.2/al-mawsuah-v7.2.apk",
-  "bytes": 129632730,
-  "md5": "dcfb95147be5c47f4b06dd6fe3bdca71",
-  "sha256": "baa7891e288507c3c07a360f026582bb32bfd8794d07bbbf3f771a7e3d8f72f0"
+  "file": "apk/al-mawsuah-v7.3.apk",
+  "release": "https://github.com/mawsuah-packs/mawsuah-packs/releases/download/v7.3/al-mawsuah-v7.3.apk",
+  "bytes": 129645018,
+  "md5": "a0fe31bbf6643c1468508775efa3fe9c",
+  "sha256": "e6938a70fb56f181fd7f1729456ee234648f1a5b5c8489889d184b76e69b98fd"
  }
 }
