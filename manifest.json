@@ -52,10 +52,15 @@
  ],
  "total_bytes": 97433992,
  "apk": {
-  "file": "apk/al-mawsuah-v7.5.apk",
-  "release": "https://github.com/mawsuah-packs/mawsuah-packs/releases/download/v7.5/al-mawsuah-v7.5.apk",
-  "bytes": 129915354,
-  "md5": "c31a87f9afe6c40f6b019137ebab02c3",
-  "sha256": "cb122ca2e49e60f6a92e032d9609674fb4f69ace18e98e2c8523497a39b19933"
+  "file": "apk/al-mawsuah-v7.8.apk",
+  "release": "https://github.com/mawsuah-packs/mawsuah-packs/releases/download/v7.8/al-mawsuah-v7.8.apk",
+  "bytes": 20478216,
+  "md5": "d78638e12e619569827e041ec6a9c79f"
+ },
+ "basic": {
+  "file": "packs-basic.mktpack",
+  "bytes": 3660786,
+  "sha256": "668d6a7a1fbd60e2f2658faf67077b2d4a3f05ddb3025427073d54926ac5c694",
+  "note": "الحزمة الأساسية (٥ كتب) — أُزيل منها الفتح الرباني"
  }
 }
