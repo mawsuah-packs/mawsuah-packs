@@ -52,15 +52,16 @@
  ],
  "total_bytes": 97433992,
  "apk": {
-  "file": "apk/al-mawsuah-v7.8.apk",
-  "release": "https://github.com/mawsuah-packs/mawsuah-packs/releases/download/v7.8/al-mawsuah-v7.8.apk",
-  "bytes": 20478216,
-  "md5": "d78638e12e619569827e041ec6a9c79f"
+  "file": "apk/al-mawsuah-v8.0.apk",
+  "release": "https://github.com/mawsuah-packs/mawsuah-packs/releases/download/v8.0/al-mawsuah-v8.0.apk",
+  "bytes": 124885466,
+  "md5": "61ec146aca4ee338b6a1015be9668b59",
+  "sha256": "58b1f37a54210ee065d143a13ee4b0e6e5d5136354f40a416623c350c57dbad9"
  },
  "basic": {
   "file": "packs-basic.mktpack",
-  "bytes": 3660786,
-  "sha256": "668d6a7a1fbd60e2f2658faf67077b2d4a3f05ddb3025427073d54926ac5c694",
-  "note": "الحزمة الأساسية (٥ كتب) — أُزيل منها الفتح الرباني"
+  "bytes": 10363923,
+  "sha256": "6f37ee692d1082d1fc93c02516b413ab77faeeceafa4ec23e19cb9ac562c0ff1",
+  "note": "الحزمة الأساسية (٦ كتب) — الفتح الرباني للقراءة فقط بدون ربط"
  }
 }
