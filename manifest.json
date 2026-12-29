@@ -52,11 +52,11 @@
  ],
  "total_bytes": 97433992,
  "apk": {
-  "file": "apk/al-mawsuah-v8.0.apk",
-  "release": "https://github.com/mawsuah-packs/mawsuah-packs/releases/download/v8.0/al-mawsuah-v8.0.apk",
+  "file": "apk/al-mawsuah-v8.2.apk",
+  "release": "https://github.com/mawsuah-packs/mawsuah-packs/releases/download/v8.2/al-mawsuah-v8.2.apk",
   "bytes": 124885466,
-  "md5": "61ec146aca4ee338b6a1015be9668b59",
-  "sha256": "58b1f37a54210ee065d143a13ee4b0e6e5d5136354f40a416623c350c57dbad9"
+  "md5": "8daf3af0b2fe5167f0bdc63058cb1083",
+  "sha256": "b47071397f26e196bfd6e48e925ee141c828bec530525eea123e8c1ce8072751"
  },
  "basic": {
   "file": "packs-basic.mktpack",
